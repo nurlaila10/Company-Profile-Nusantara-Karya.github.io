@@ -34,12 +34,12 @@ const PROJECTS = [
 
 const TEAM = [
     { nama: "Mochammad Prasetyo", gender: "male", portrait: "bald-beard", jabatan: "Direktur Utama", bio: "Pengalaman lebih dari 15 tahun memimpin proyek skala besar." },
-    { nama: "Siti Halimah", gender: "female", portrait: "hijab-glasses", jabatan: "Kepala Operasional", bio: "Memastikan setiap proyek berjalan sesuai jadwal dan anggaran." },
+    { nama: "Rizka Adelia", gender: "female", portrait: "hijab-glasses", jabatan: "Kepala Operasional", bio: "Memastikan setiap proyek berjalan sesuai jadwal dan anggaran." },
     { nama: "Nuriyandi Darmawan", gender: "male", portrait: "glasses-cut", jabatan: "Manajer Proyek", bio: "Mengoordinasikan tim lapangan dan komunikasi dengan klien." },
     { nama: "Nurlaila Ramadhani", gender: "female", portrait: "long-straight", jabatan: "Kepala Desain", bio: "Merancang solusi visual dan teknis yang siap dibangun." },
     { nama: "Karmila Rahmawati", gender: "female", portrait: "curly-woman", jabatan: "Manajer Keuangan", bio: "Mengelola anggaran, penagihan, dan laporan keuangan proyek." },
     { nama: "Miftahul Anam", gender: "male", portrait: "short-hair", jabatan: "Insinyur Lapangan", bio: "Mengawasi pekerjaan di lokasi dan menjaga standar mutu." },
-    { nama: "Elsa Rusantiana", gender: "female", portrait: "long-wave", jabatan: "Kepala Pemasaran", bio: "Membangun hubungan klien dan menyampaikan cerita proyek kami." },
+    { nama: "Risti Yolanda", gender: "female", portrait: "long-wave", jabatan: "Kepala Pemasaran", bio: "Membangun hubungan klien dan menyampaikan cerita proyek kami." },
 ];
 
 const TESTIMONIALS = [
